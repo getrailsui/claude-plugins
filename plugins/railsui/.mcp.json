@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "railsui-web": {
+      "type": "http",
+      "url": "https://railsui.com/mcp"
+    }
+  }
+}

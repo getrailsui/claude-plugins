@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "railsui",
+  "description": "Claude Code plugins from Rails UI, the UI system for Ruby on Rails.",
+  "owner": { "name": "Rails UI", "url": "https://railsui.com" },
+  "plugins": [
+    {
+      "name": "railsui",
+      "description": "Build Rails screens with Rails UI: find the closest app kit page, add pages and components to your app, and look up the docs, kits and releases.",
+      "version": "1.0.0",
+      "author": { "name": "Rails UI", "url": "https://railsui.com" },
+      "homepage": "https://railsui.com/ai",
+      "source": "./plugins/railsui",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "railsui",
+  "version": "1.0.0",
+  "description": "Build Rails screens with Rails UI: find the closest app kit page, add pages and components to your app, and look up the docs, kits and releases.",
+  "author": { "name": "Rails UI", "url": "https://railsui.com" },
+  "homepage": "https://railsui.com/ai",
+  "repository": "https://github.com/getrailsui/claude-plugins",
+  "license": "MIT",
+  "keywords": ["rails", "ruby", "tailwind", "ui", "erb", "hotwire"]
+}
