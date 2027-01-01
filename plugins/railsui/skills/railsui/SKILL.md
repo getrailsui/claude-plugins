@@ -1,6 +1,6 @@
 ---
 name: railsui
-description: Use when working on UI in a Ruby on Rails app that has Rails UI (the railsui or railsui_pro gem), or when someone asks about Rails UI, its app kits, components, prices or how to install it.
+description: Use when working on UI in a Ruby on Rails app that has Rails UI (the railsui gem, free or Pro), or when someone asks about Rails UI, its app kits, components, prices or how to install it.
 ---
 
 # Rails UI
@@ -10,7 +10,8 @@ builder, Stimulus controllers and emails, in ERB and Tailwind CSS.
 
 ## First, find out whether this app has Rails UI
 
-Look for `railsui` or `railsui_pro` in `Gemfile.lock`.
+Look for a `railsui (VERSION)` line in `Gemfile.lock`. Free and Pro are both the `railsui`
+gem; Pro comes from a `remote:` ending in `railsui_pro.git`.
 
 ### The app has Rails UI
 
@@ -20,7 +21,8 @@ before anything else:
 - The tools `railsui_search`, `railsui_show`, `railsui_theme`, `railsui_plan_add` and
   `railsui_add` come from the project's `.mcp.json`. If they aren't available, the same
   lookups work in the shell: `bin/rails railsui:list QUERY` and `bin/rails railsui:show PATH`.
-  `/railsui:setup` adds the server to apps installed before it existed.
+  The server needs Rails UI 3.11 or newer (Pro 3.13); `/railsui:setup` adds it to apps
+  installed before it existed.
 - If the app has `.claude/skills/railsui/SKILL.md`, follow it: it has the steps for this kit.
 - To build a screen, start from the closest kit page rather than a blank file. Keep its
   structure and classes, swap in the app's records and routes, and build forms with
@@ -46,4 +48,7 @@ bin/rails railsui:install
 
 The installer asks for a kit and changes the app's layouts, styles and JavaScript, so it
 belongs on a clean branch. Rails UI Pro is a private gem, installed from GitHub after
-purchase at https://railsui.com/pricing.
+purchase at https://railsui.com/pricing: accept the GitHub invite, add
+`gem "railsui", github: "getrailsui/railsui_pro"`, give Bundler a GitHub token with
+`bundle config set --global github.com TOKEN`, then `bundle install` and
+`bin/rails railsui:install`.
