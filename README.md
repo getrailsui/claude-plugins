@@ -23,6 +23,9 @@ The tools that read and add your kit's source run inside the app, from the gem:
 `bin/rails railsui:mcp`. `rails railsui:install` adds them to `.mcp.json` (Rails UI 3.11 and
 Pro 3.13 or newer), so everyone on the team gets them; this plugin doesn't start a second copy.
 
+`/railsui:add`, `/railsui:setup` and the in-app tools need Rails UI 3.11 or newer (Pro 3.13).
+The railsui.com tools work anywhere.
+
 Cursor and Codex: see https://railsui.com/ai.
 
 MIT licence.
